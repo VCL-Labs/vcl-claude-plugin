@@ -1,0 +1,15 @@
+{
+  "name": "vibecodinglist",
+  "displayName": "VibeCodingList",
+  "version": "0.1.0",
+  "description": "Launch your project with a focused feedback question and turn VCL feedback into an improvement plan, supported by discovery and published Research.",
+  "author": { "name": "VibeCodingList", "url": "https://vibecodinglist.com" },
+  "homepage": "https://vibecodinglist.com/claude",
+  "supportUrl": "https://vibecodinglist.com/claude",
+  "repository": "https://github.com/VCL-Labs/vcl-claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://vibecodinglist.com/privacy",
+  "termsOfServiceUrl": "https://vibecodinglist.com/terms",
+  "keywords": ["vibe coding", "research", "projects", "feedback"],
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "vibecodinglist",
+  "description": "The VibeCodingList plugin for Claude Code.",
+  "owner": { "name": "VibeCodingList", "url": "https://vibecodinglist.com" },
+  "plugins": [
+    {
+      "name": "vibecodinglist",
+      "source": "./",
+      "description": "Launch on VibeCodingList and turn feedback into fixes, from Claude Code."
+    }
+  ]
+}

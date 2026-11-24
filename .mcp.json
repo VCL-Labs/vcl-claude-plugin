@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vcl": {
+      "type": "http",
+      "url": "https://vibecodinglist.com/mcp/claude"
+    }
+  }
+}
