@@ -19,4 +19,4 @@ To add a permission later, the user chooses Re-authenticate in the same place; t
 
 Never ask for a password, token or API key, and never use one pasted into the chat. FEATURE_DISABLED means the capability is not available for that account; signing in again does not change it.
 
-To end access, the user opens Connected agents in their VCL developer settings (https://vibecodinglist.com/me/developer?tab=mcp) and chooses Disconnect next to every entry named "Claude Code (plugin:vibecodinglist:vcl)"; there can be more than one. Signing out inside Claude Code only removes the sign-in from their machine; VCL keeps the connection until they disconnect it there.
+To end access, the user opens Connected agents in their VCL developer settings (https://vibecodinglist.com/me/developer?tab=mcp) and chooses Disconnect next to every entry named "Claude Code (plugin:vibecodinglist:vcl)"; there can be more than one. Signing out inside Claude Code removes the sign-in from their machine but does not end the connection.

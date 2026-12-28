@@ -1,8 +1,8 @@
 {
   "name": "vibecodinglist",
   "displayName": "VibeCodingList",
-  "version": "0.1.1",
-  "description": "Launch your project with a focused feedback question and turn VCL feedback into an improvement plan, supported by discovery and published Research.",
+  "version": "0.1.2",
+  "description": "List your app on VibeCodingList (VCL), a community where builders give each other feedback, and turn the feedback you get into an improvement plan. You can also search public projects, template catalogues and Vibe Jams (hackathons and build challenges), and read VCL's published research.",
   "author": { "name": "VibeCodingList", "url": "https://vibecodinglist.com" },
   "homepage": "https://vibecodinglist.com/claude",
   "supportUrl": "https://vibecodinglist.com/claude",
