@@ -1,7 +1,7 @@
 {
   "name": "vibecodinglist",
   "displayName": "VibeCodingList",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "List your app on VibeCodingList (VCL), a community where builders give each other feedback, and turn the feedback you get into an improvement plan. You can also search public projects, template catalogues and Vibe Jams (hackathons and build challenges), and read VCL's published research.",
   "author": { "name": "VibeCodingList", "url": "https://vibecodinglist.com" },
   "homepage": "https://vibecodinglist.com/claude",
@@ -10,6 +10,5 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://vibecodinglist.com/privacy",
   "termsOfServiceUrl": "https://vibecodinglist.com/terms",
-  "keywords": ["vibe coding", "research", "projects", "feedback"],
-  "mcpServers": "./.mcp.json"
+  "keywords": ["vibe coding", "research", "projects", "feedback"]
 }

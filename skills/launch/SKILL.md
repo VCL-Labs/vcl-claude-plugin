@@ -3,7 +3,7 @@ name: launch
 description: Prepare and submit a VCL listing with one focused feedback question, check moderation status, or edit an owned listing. Load this skill before any call to submit_project or update_project.
 ---
 
-Use `get_account_connection` to verify the connected VCL account. `list_my_projects` requires `projects:read`; `submit_project` and `update_project` require `projects:write`. You cannot follow an OAuth challenge here: when the account is not signed in or lacks a permission, load the `connect` skill of this plugin before you answer and tell the user what it says. Never ask for pasted credentials or claim that a browser login grants plugin access.
+Use `get_account_connection` to verify the connected VCL account. `list_my_projects` requires `projects:read`; `submit_project` and `update_project` require `projects:write`. You cannot follow an OAuth challenge here: when the account is not signed in or lacks a permission, load the `connect` skill of this plugin before you answer and tell the user what it says. Never ask for pasted sign-in details or claim that a browser login grants plugin access.
 
 Prepare the listing from facts supplied by the user or verified sources. Required submission fields include name, description, project URL, a public HTTP(S) cover-image URL, whether the user created the project, and compatible review platforms. A chat attachment alone is not a hosted cover URL. Use the tool's schema for allowed fields and values. Do not invent authorship or platform support.
 
